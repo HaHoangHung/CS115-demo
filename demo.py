@@ -34,7 +34,7 @@ for a,Z,cm,t in zip(axs,(d,st),("YlOrRd","Purples"),
     a.set_title(t,fontsize=12,pad=10); a.set_xticks([]);a.set_yticks([])
     for sp in a.spines.values(): sp.set_visible(True)
     a.text(-.42,-.38,"S",ha="left",va="top",fontsize=14,weight="bold",color="w" if cm=="YlOrRd" else "w")
-    a.text(4.42,4.38,"T",ha="right",va="bottom",fontsize=14,weight="bold",color=BLUE)
+    # a.text(4.42,4.38,"T",ha="right",va="bottom",fontsize=14,weight="bold",color=BLUE)
     cb=plt.colorbar(im,ax=a,fraction=.046,pad=.03); cb.set_ticks([0,Z.max()]); cb.set_ticklabels(["low","high"]); cb.ax.tick_params(length=0)
 plt.tight_layout(); plt.savefig("demo2_heatmap_two_formulations.png",dpi=160); plt.close()
 
